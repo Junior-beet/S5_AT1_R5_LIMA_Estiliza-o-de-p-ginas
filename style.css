@@ -1,0 +1,152 @@
+/* --------- ESTILOS GERAIS --------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    font-family: "Arial", sans-serif;
+    background-color: #f2fdf7; /* verde muito claro */
+    color: #2c3e2f; /* verde escuro suave */
+    line-height: 1.6;
+}
+
+/* Container geral para limitar largura */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+/* --------- CABEÇALHO --------- */
+header {
+    background-color: #49d4de; /* verde claro suave */
+    padding: 20px 0;
+    border-bottom: 3px solid #8f56eb;
+}
+
+header .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+header .logo img {
+    width: 45px;
+}
+
+header .logo h1 {
+    font-size: 1.8rem;
+    color: #1c6ce3;
+    font-weight: bold;
+}
+
+/* --------- MENU --------- */
+nav {
+    margin-top: 15px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #236b47;
+    font-weight: bold;
+    padding: 8px 15px;
+    transition: 0.3s;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background-color: #11a49a;
+    color: #ffffff;
+}
+
+/* --------- SEÇÃO HERO --------- */
+.hero {
+    background: url("./assets/imagem.jpg") center/cover no-repeat;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    color: white;
+    background-blend-mode: overlay;
+    background-color: rgba(0, 80, 60, 0.4);
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    max-width: 700px;
+}
+
+/* --------- SEÇÕES --------- */
+section {
+    margin: 50px auto;
+}
+
+section h3 {
+    font-size: 1.9rem;
+    color: #0364cb;
+    margin-bottom: 15px;
+}
+
+section p {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+/* --------- CARDS DE PROJETOS --------- */
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    border-radius: 8px;
+    width: 300px;
+    padding: 20px;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.1);
+    border-top: 4px solid #691fc4;
+}
+
+.card h4 {
+    margin-bottom: 10px;
+    color: #1629b4;
+}
+
+/* --------- RODAPÉ --------- */
+footer {
+    background-color: #6093ca;
+    padding: 30px 0;
+    text-align: center;
+    color: #ffffff;
+    margin-top: 40px;
+}
+
+/* --------- RESPONSIVIDADE --------- */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero h2 {
+        font-size: 1.8rem;
+    }
+
+    .cards {
+        justify-content: center;
+    }
+}
+
